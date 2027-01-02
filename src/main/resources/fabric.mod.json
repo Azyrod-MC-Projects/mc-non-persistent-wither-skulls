@@ -7,12 +7,11 @@
   "authors": ["Azyrod"],
   "contributors": [],
   "contact": {
-    "email": "azyrodyt@gmail.com",
-    "homepage": "https://github.com/Azyrod/mc-non-persistent-wither-skulls",
+    "homepage": "https://modrinth.com/mod/non-persistent-wither-skulls",
     "issues": "https://github.com/Azyrod/mc-non-persistent-wither-skulls/issues",
     "sources": "https://github.com/Azyrod/mc-non-persistent-wither-skulls"
   },
-  "license": "Apache-2.0 license",
+  "license": "Apache-2.0",
   "icon": "assets/non-persistent-wither-skulls/icon.png",
   "environment": "*",
   "entrypoints": {
@@ -25,6 +24,7 @@
   ],
   "depends": {
     "fabricloader": ">=${loader_version}",
-    "minecraft": "~${minecraft_version}"
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25"
   }
 }
